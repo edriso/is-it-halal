@@ -28,7 +28,9 @@ description: >-
   show awrah (a woman or girl, or a man uncovered between navel and knee, in models,
   test photos, fixtures or screenshots);
   fortune-telling, astrology, horoscopes, tarot, evil eye, hamsa or other luck and
-  protection charms, or items sold as bringing luck, protection or healing; deceptive commerce such as hidden fees, fake scarcity,
+  protection charms, or items sold as bringing luck, protection or healing; content or
+  goods for another faith's festival (Christmas, Easter, Valentine's Day, Halloween, Diwali),
+  including example labels, demo data and screenshots; deceptive commerce such as hidden fees, fake scarcity,
   fake reviews or dark patterns; suppressing, replacing or re-attributing real reviews and
   ratings; or tracking and engagement mechanics built to be hard to leave. Also use when
   asked "should I build this", "is this halal", "is this haram",

@@ -9,7 +9,9 @@ description: >-
   show awrah (a woman or girl, or a man uncovered between navel and knee, in models,
   test photos, fixtures or screenshots);
   fortune-telling, astrology, horoscopes, tarot, evil eye, hamsa or other luck and
-  protection charms, or items sold as bringing luck, protection or healing; deceptive commerce such as hidden fees, fake scarcity,
+  protection charms, or items sold as bringing luck, protection or healing; content or
+  goods for another faith's festival (Christmas, Easter, Valentine's Day, Halloween, Diwali),
+  including example labels, demo data and screenshots; deceptive commerce such as hidden fees, fake scarcity,
   fake reviews or dark patterns; suppressing, replacing or re-attributing real reviews and
   ratings; or tracking and engagement mechanics built to be hard to leave. Also use when
   asked "should I build this", "is this halal", "is this haram",
@@ -66,8 +68,9 @@ user, and that is how it makes money", look closer even when no category matched
 | **Gold and silk for men** | Making, configuring or selling gold or silk for men to wear | None claimed |
 | **Devotional objects** | Producing or configuring objects used in worship | None claimed |
 | **Awrah in images** | Producing, editing, uploading or QAing images that show a woman or girl, or a man uncovered between navel and knee: model shots, sample or test photos, fixtures, screenshots of a page that shows one | None claimed |
+| **Festivals of other faiths** | Producing content that celebrates or promotes another faith's festival or one grown from it (Christmas, Easter, Valentine's Day, Halloween, Diwali): campaign copy, banners, labels, demo data and screenshots, and goods made for the day such as cards, trees and ornaments | None claimed |
 
-The last three rows rest on no harm argument and should not pretend to. If any is not
+The last four rows rest on no harm argument and should not pretend to. If any is not
 part of the user's line, drop it.
 
 With awrah in images the picture is the category, not the code around it, and not every
@@ -94,6 +97,17 @@ it is for. When the live copy reads clean, check the older one too (the import s
 previous site), where the claim was usually written plainly. Call it amber and ask. A charm
 in the jeweler's sense, a small pendant, is not one: a heart or an initial on a chain is a
 shape.
+
+With festivals the occasion is the category, not the season or the shop. A gift guide, a
+winter sale or an order-by date before the holidays is a shop doing business, and a generic
+feature a merchant may later point at a festival (a highlighted menu link, a banner, a
+countdown) is plumbing, so it is green. What you write into it is not: festival copy,
+labels, demo data or screenshots are the work itself. Name the example "Favorites" or
+"Winter Sale" rather than "Valentine's" or "Christmas" and the same work is green. Goods
+made for the day, like Christmas cards, trees or ornaments, are the row. Sales days built
+on a festival's calendar, like Black Friday, are where scholars differ: some allow the sale
+and only bar selling for the celebration, others bar promotions aimed at the day. Name it
+and let the user draw the line.
 
 With gold and silk the wearer is the category, not the material. A gold chain sold for
 women is jewelry; the same chain listed for men is the row. Plated, filled and low-karat
@@ -216,7 +230,10 @@ Khamr, maysir, and drawing lots for decisions (kahana): 5:90. Amulets (kahana): 
 from Ibn Mas'ud. Gharar and ghish: Sahih Muslim. Zulm: hadith qudsi in Sahih Muslim from
 Abu Dharr. Fawahish: 17:32. Gold and silk for men: Abu Musa al-Ash'ari, in Tirmidhi and
 Nasa'i. Lowering the gaze and not revealing adornment (awrah in images): 24:30-31, and
-Sahih Muslim from Abu Sa'id al-Khudri on not looking at another's awrah. Doubtful
+Sahih Muslim from Abu Sa'id al-Khudri on not looking at another's awrah. Festivals of
+other faiths: Anas, in Abu Dawud and Nasa'i, on the two days of play in Medina replaced by
+the two Eids, and Ibn Umar, in Abu Dawud, "whoever imitates a people is one of them".
+Doubtful
 matters: Nawawi's sixth, from an-Nu'man ibn Bashir, in Bukhari and Muslim, whose working
 form is: **if it keeps nagging, that is information.**
 

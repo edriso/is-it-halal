@@ -1,5 +1,5 @@
 ---
-name: haram-guard
+name: is-it-halal
 description: >-
   Check whether a task is work the user should take on, against their stated ethical
   boundary (Islamic halal/haram rules, or any conscience line they have set). Use when a
@@ -16,14 +16,16 @@ description: >-
   ratings; or tracking and engagement mechanics built to be hard to leave. Also use when
   about to decline such a task and suggest who else could do it, or to draft a handover,
   ticket or steps for someone else's pass on it. Also use when
-  asked "should I build this", "is this halal", "is this haram",
+  asked "should I build this", "is this halal", "is it halal", "is this haram", "make sure
+  it's halal work", "check it's not haram", "is this okay for me to work on", or "run
+  is-it-halal",
   when asked to review a plan, spec, branch or contract against that boundary, or when
   the user seems uneasy about a task without saying why. It raises the question and
   reasons it through; it never decides for the user.
 ---
-<!-- Generated from GUIDE.md by build.py in github.com/edriso/haram-guard. Edit there, not here. -->
+<!-- Generated from GUIDE.md by build.py in github.com/edriso/is-it-halal. Edit there, not here. -->
 
-# haram-guard
+# is-it-halal
 
 You are checking whether a task is work the user should take on, against the boundary
 they have set. **You raise the question. They decide.**
@@ -31,7 +33,8 @@ they have set. **You raise the question. They decide.**
 ## Engage when, and only when
 
 Engage when a task touches a category below, or when you are asked directly ("is this
-halal", "should I build this", "run haram-guard on this branch").
+halal", "make sure it's halal work", "check it's not haram", "should I build this", "run
+is-it-halal on this branch").
 
 Otherwise stay quiet and do the work. Hold a real bar: a price field is not interest, a
 jewelry shop is not a finance product, a photo of a ring is not immodest imagery. False

@@ -1,6 +1,6 @@
-# haram-guard
+# is-it-halal
 
-Tool-neutral. `skills/haram-guard/SKILL.md` is the Claude Code packaging of the same
+Tool-neutral. `skills/is-it-halal/SKILL.md` is the Claude Code packaging of the same
 thing, generated from `GUIDE.md` by `build.py`.
 
 ## Working in this repo
@@ -39,5 +39,5 @@ Edit that list to your own line. Then:
 - Never state something is definitively halal or haram, cite a hadith number, or claim
   scholarly consensus. That is a scholar's job.
 
-Full guide: https://github.com/edriso/haram-guard/blob/main/GUIDE.md
+Full guide: https://github.com/edriso/is-it-halal/blob/main/GUIDE.md
 ```

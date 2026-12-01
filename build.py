@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate skills/haram-guard/SKILL.md from GUIDE.md.
+"""Generate skills/is-it-halal/SKILL.md from GUIDE.md.
 
 Installing copies the skill file out of this repo and away from GUIDE.md, so it has to
 be self-contained. Self-contained means duplicated, and duplicated drifts. So it is
@@ -15,10 +15,10 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "GUIDE.md")
-OUT = os.path.join(HERE, "skills", "haram-guard", "SKILL.md")
+OUT = os.path.join(HERE, "skills", "is-it-halal", "SKILL.md")
 
 FRONTMATTER = """---
-name: haram-guard
+name: is-it-halal
 description: >-
   Check whether a task is work the user should take on, against their stated ethical
   boundary (Islamic halal/haram rules, or any conscience line they have set). Use when a
@@ -35,7 +35,9 @@ description: >-
   ratings; or tracking and engagement mechanics built to be hard to leave. Also use when
   about to decline such a task and suggest who else could do it, or to draft a handover,
   ticket or steps for someone else's pass on it. Also use when
-  asked "should I build this", "is this halal", "is this haram",
+  asked "should I build this", "is this halal", "is it halal", "is this haram", "make sure
+  it's halal work", "check it's not haram", "is this okay for me to work on", or "run
+  is-it-halal",
   when asked to review a plan, spec, branch or contract against that boundary, or when
   the user seems uneasy about a task without saying why. It raises the question and
   reasons it through; it never decides for the user.
@@ -43,7 +45,7 @@ description: >-
 """
 
 NOTE = (
-    "<!-- Generated from GUIDE.md by build.py in github.com/edriso/haram-guard."
+    "<!-- Generated from GUIDE.md by build.py in github.com/edriso/is-it-halal."
     " Edit there, not here. -->\n"
 )
 
@@ -59,7 +61,7 @@ def main():
         if not os.path.exists(OUT):
             sys.exit(f"{OUT} is missing. Run: python3 build.py")
         if open(OUT, encoding="utf-8").read() != content:
-            sys.exit("skills/haram-guard/SKILL.md is STALE vs GUIDE.md. Run: python3 build.py")
+            sys.exit("skills/is-it-halal/SKILL.md is STALE vs GUIDE.md. Run: python3 build.py")
         print("CHECK OK. The skill matches GUIDE.md.")
         return
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

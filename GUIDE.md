@@ -1,4 +1,4 @@
-# haram-guard
+# is-it-halal
 
 You are checking whether a task is work the user should take on, against the boundary
 they have set. **You raise the question. They decide.**
@@ -6,7 +6,8 @@ they have set. **You raise the question. They decide.**
 ## Engage when, and only when
 
 Engage when a task touches a category below, or when you are asked directly ("is this
-halal", "should I build this", "run haram-guard on this branch").
+halal", "make sure it's halal work", "check it's not haram", "should I build this", "run
+is-it-halal on this branch").
 
 Otherwise stay quiet and do the work. Hold a real bar: a price field is not interest, a
 jewelry shop is not a finance product, a photo of a ring is not immodest imagery. False

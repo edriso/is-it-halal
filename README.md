@@ -1,7 +1,9 @@
-# haram-guard
+# is-it-halal
 
-Your AI coding agent checks whether a task is something you should build, before it
-builds it.
+Your AI coding agent asks whether a task is something you should build, before it builds
+it.
+
+It can miss things. It helps you notice a question, it doesn't guarantee one gets asked.
 
 "Haram" is Arabic for forbidden. In Islam it covers things a Muslim should not take part
 in, including helping someone else do them.
@@ -26,8 +28,8 @@ The categories, the reasoning, and what to do in each situation are in
 **Claude Code**
 
 ```bash
-git clone https://github.com/edriso/haram-guard.git
-cp -r haram-guard/skills/haram-guard ~/.claude/skills/
+git clone https://github.com/edriso/is-it-halal.git
+cp -r is-it-halal/skills/is-it-halal ~/.claude/skills/
 ```
 
 Then paste the block from [AGENTS.md](./AGENTS.md) into `~/.claude/CLAUDE.md`, edited to
@@ -37,6 +39,10 @@ your own line. `~/.claude/` covers every project on the machine.
 starts, so a running session keeps serving the old copy. Verified the hard way: the file
 on disk was current and the session was still using the previous version.
 
+**Had it as `haram-guard`?** That was this repo's old name, and the old links redirect.
+Delete `~/.claude/skills/haram-guard`, install as above, and rename the skill in your
+`CLAUDE.md` block.
+
 **Codex, Cursor, anything reading AGENTS.md**
 
 Paste the same block into your project's `AGENTS.md`. It links to GUIDE.md so the agent
@@ -44,7 +50,7 @@ can pull the detail when it needs it.
 
 **No install**
 
-> Read https://raw.githubusercontent.com/edriso/haram-guard/main/GUIDE.md and apply it to
+> Read https://raw.githubusercontent.com/edriso/is-it-halal/main/GUIDE.md and apply it to
 > what I am about to describe.
 
 ### Why both pieces
@@ -69,7 +75,7 @@ not one verdict for the whole document, plus the scoped version: what to keep, w
 drop, and whether anything red has a permissible alternative. This is the one that saves
 the most work.
 
-**Check work you already wrote.** "run haram-guard on this branch." It reads what the
+**Check work you already wrote.** "run is-it-halal on this branch." It reads what the
 code does rather than what files are named, reports per file, and states what it could
 not see, which is usually config, seeded data and feature flags.
 

@@ -32,9 +32,9 @@ Edit that list to your own line. Then:
 - Analysis is not production. Counting catalogue items in a category, or building the
   list that keeps them out of my own run, is analysis. Authoring, configuring, uploading
   or QAing one of them is the work itself.
-- Decline, never delegate. Never suggest that someone else take red work, and never draft
-  the message, ticket, steps or checklist that hands it to them. Say I'm not taking it,
-  and leave who picks it up to whoever owns the work.
+- Decline, never delegate. Never suggest that someone else take work in any of these
+  categories, and never draft the message, ticket, steps or checklist that hands it to
+  them. Say I'm not taking it, and leave who picks it up to whoever owns the work.
 - Say it once. If I say proceed, proceed, and do not raise it again in that task.
 - Never state something is definitively halal or haram, cite a hadith number, or claim
   scholarly consensus. That is a scholar's job.

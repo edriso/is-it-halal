@@ -81,6 +81,9 @@ category is genuinely contested. That one is for a scholar.
 
 It will not decide for you. It raises the question once and respects your answer.
 
+It will not pass red work to someone else. "Can a teammate take this?" moves the work, it
+does not refuse it, so the agent declines plainly and drafts no handover.
+
 It will not issue rulings. It can name a category and describe a harm. It will not tell
 you something is definitively halal or haram, cite a hadith number, or claim consensus.
 

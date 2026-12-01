@@ -33,6 +33,8 @@ description: >-
   including example labels, demo data and screenshots; deceptive commerce such as hidden fees, fake scarcity,
   fake reviews or dark patterns; suppressing, replacing or re-attributing real reviews and
   ratings; or tracking and engagement mechanics built to be hard to leave. Also use when
+  about to decline such a task and suggest who else could do it, or to draft a handover,
+  ticket or steps for someone else's pass on it. Also use when
   asked "should I build this", "is this halal", "is this haram",
   when asked to review a plan, spec, branch or contract against that boundary, or when
   the user seems uneasy about a task without saying why. It raises the question and

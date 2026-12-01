@@ -20,27 +20,21 @@ OUT = os.path.join(HERE, "skills", "is-it-halal", "SKILL.md")
 FRONTMATTER = """---
 name: is-it-halal
 description: >-
-  Check whether a task is work the user should take on, against their stated ethical
-  boundary (Islamic halal/haram rules, or any conscience line they have set). Use when a
-  task involves lending, interest, APR, credit or financing; gambling, betting, prize
-  draws or loot boxes; alcohol, tobacco or other intoxicants; adult or immodest content;
-  devotional or religious objects; gold or silk jewelry or clothing for men; images that
-  show awrah (a woman or girl, or a man uncovered between navel and knee, in models,
-  test photos, fixtures or screenshots);
-  fortune-telling, astrology, horoscopes, tarot, evil eye, hamsa or other luck and
-  protection charms, or items sold as bringing luck, protection or healing; content or
-  goods for another faith's festival (Christmas, Easter, Valentine's Day, Halloween, Diwali),
-  including example labels, demo data and screenshots; deceptive commerce such as hidden fees, fake scarcity,
-  fake reviews or dark patterns; suppressing, replacing or re-attributing real reviews and
-  ratings; or tracking and engagement mechanics built to be hard to leave. Also use when
-  about to decline such a task and suggest who else could do it, or to draft a handover,
-  ticket or steps for someone else's pass on it. Also use when
-  asked "should I build this", "is this halal", "is it halal", "is this haram", "make sure
-  it's halal work", "check it's not haram", "is this okay for me to work on", or "run
-  is-it-halal",
-  when asked to review a plan, spec, branch or contract against that boundary, or when
-  the user seems uneasy about a task without saying why. It raises the question and
-  reasons it through; it never decides for the user.
+  Check whether a task is work a Muslim user should take on, against Islamic halal and
+  haram rules as the user holds them. Use when a task touches interest, lending, credit,
+  buy now pay later or late fees; gambling, prize draws or loot boxes; commercial
+  insurance, shipping protection or extended warranties; alcohol, tobacco or other
+  intoxicants; pork or other forbidden food; adult or immodest content; images showing a
+  woman or girl, or a man uncovered between navel and knee; devotional or religious
+  objects; gold or silk for men; fortune-telling, astrology, magic, or luck and
+  protection charms like the evil eye or hamsa; another faith's festival (Christmas,
+  Easter, Valentine's Day, Halloween, Diwali), even in demo labels or screenshots;
+  deceptive commerce like hidden fees, fake scarcity, fake "was" prices or fake reviews;
+  hiding or misusing real reviews; or tracking and engagement built to be hard to leave.
+  Also use when about to suggest someone else take such work, or to draft a handover for
+  it; and when asked "is it halal", "is this haram", "make sure it's halal work", "check
+  it's not haram", "should I build this", or to review a plan, ticket, branch or
+  contract for it. It raises the question; it never decides for the user.
 ---
 """
 

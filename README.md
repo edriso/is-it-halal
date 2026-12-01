@@ -5,13 +5,9 @@ it.
 
 It can miss things. It helps you notice a question, it doesn't guarantee one gets asked.
 
-"Haram" is Arabic for forbidden. In Islam it covers things a Muslim should not take part
-in, including helping someone else do them.
-
-**Not Muslim? Still useful.** Most categories sit on a harm you already recognise: debt
-traps, rigged odds, deceptive pricing, exploitation. Delete the four rows that rest on
-belief alone and the rest is a conscience checklist with older roots than most of our
-industry's ethics guidelines.
+"Halal" is Arabic for permitted and "haram" for forbidden. In Islam, haram covers things a
+Muslim should not take part in, including helping someone else do them. This tool is for
+Muslim developers who want their work to stay halal.
 
 ## The test
 
@@ -32,8 +28,13 @@ git clone https://github.com/edriso/is-it-halal.git
 cp -r is-it-halal/skills/is-it-halal ~/.claude/skills/
 ```
 
-Then paste the block from [AGENTS.md](./AGENTS.md) into `~/.claude/CLAUDE.md`, edited to
-your own line. `~/.claude/` covers every project on the machine.
+Then paste the block from [AGENTS.md](./AGENTS.md) into `~/.claude/CLAUDE.md`. Where
+scholars differ, set it to the view you follow. `~/.claude/` covers every project on the
+machine.
+
+**Updating:** `git pull` in your clone, then copy the skill folder again. Or symlink it
+once and just pull after that:
+`ln -s "$PWD/skills/is-it-halal" ~/.claude/skills/is-it-halal`
 
 **Restart Claude Code after installing or updating.** Skills are read when the session
 starts, so a running session keeps serving the old copy. Verified the hard way: the file
@@ -57,7 +58,7 @@ can pull the detail when it needs it.
 
 | | Loads |
 |---|---|
-| The three-line block in your instructions file | Always |
+| The block in your instructions file | Always |
 | The skill / guide | When relevant, or when you ask |
 
 A skill loads when the agent judges it relevant, which is not the same as always. The
@@ -68,7 +69,8 @@ block makes sure the question gets asked; the guide knows how to answer it.
 **It just happens.** You are working, the task touches a category, the agent says so in a
 sentence before writing code. You answer, it carries on.
 
-**Ask about a task.** "is this halal?" Verdict and reason.
+**Ask about a task.** "is this halal?", "make sure it's halal work", "check it's not
+haram". Verdict and reason.
 
 **Check a plan before you build it.** Paste the ticket or spec. You get a per-item table,
 not one verdict for the whole document, plus the scoped version: what to keep, what to
@@ -103,34 +105,24 @@ something people click past, which is worse than nothing because it feels like p
 
 ## Evidence
 
-Scriptural sources are verified against the source, listed at the end of
-[GUIDE.md](./GUIDE.md). The one worth reading: the Prophet (peace be upon him) cursed the
-one who takes interest, the one who pays it, **the one who records it**, and the two
-witnesses, and said they are all equal (Sahih Muslim). The one who records it is the
-person who builds the system that stores it.
+The rulings rest on the Qur'an and Sunnah, listed under Sources at the end of
+[GUIDE.md](./GUIDE.md). Each one is checked on quran.com, sunnah.com, or the fatwa body
+it names. The harm column
+helps the agent spot a case. It is never the reason for a ruling.
 
-Harm claims should be checkable too. Alcohol is the worked example: [WHO
-2024](https://www.who.int/publications/i/item/9789240096745) attributes 2.6 million
-deaths in 2019 to alcohol, 4.7% of all deaths, and
-[IARC](https://www.iarc.who.int/wp-content/uploads/2018/07/pr196_E.pdf) classifies it a
-Group 1 carcinogen. Honest complication: whether *low* levels are net harmful for overall
-mortality is contested right now, with [NASEM
-2025](https://www.nationalacademies.org/publications/28582) reaching a different
-conclusion from a federal review the same year. The cancer link at low levels is the part
-nearly everyone agrees on. See also the [Surgeon General's 2025
-advisory](https://www.ncbi.nlm.nih.gov/books/NBK614465/).
-
-The other categories have scriptural citations but not harm evidence at that standard yet.
+The one worth reading: the Prophet (peace be upon him) cursed the one who takes interest,
+the one who pays it, **the one who records it**, and the two witnesses, and said they are
+all equal (Sahih Muslim). The one who records it is the person who builds the system that
+stores it.
 
 ## Contributing
 
 Edit `GUIDE.md`, run `python3 build.py`, commit the regenerated skill. `build.py --check`
-fails if they drift.
+fails if they drift. [AGENTS.md](./AGENTS.md) has the rules for adding a category.
 
-Most wanted: harm evidence for the other categories at the standard of the alcohol
-section, real grey cases with where the line fell, and corrections. If something here
-misstates a ruling, open an issue and say so plainly.
+Most wanted: real grey cases with where the line fell, and corrections with a source. If
+something here misstates a ruling, open an issue and say so plainly.
 
 ## License
 
-MIT. Fork it and change the categories to your own conscience.
+MIT.

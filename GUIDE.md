@@ -26,30 +26,31 @@ parties agreeing an interest rate, a devotional object someone sincerely wants, 
 of wine an adult drinks quietly at home. Needing to find a victim first replaces the rule
 with a guess about consequences, which is the job the rule was doing.
 
-The harm column below is for two other things: it is the bridge for people who do not
-share the belief, and it catches what the list misses. So ask a second question too:
+The harm column below helps you spot a case, and it catches what the list misses. It is
+never the reason for a ruling. So ask a second question too:
 **if this ships and works exactly as intended, who gets hurt?** If the answer is "the
 user, and that is how it makes money", look closer even when no category matched.
 
 ## Categories
 
-| Category | Covers | Harm anyone can see |
+| Category | Covers | Harm you can see |
 |---|---|---|
-| **Riba** | Interest, APR, lending, credit, financing, late fees acting as interest | Debt traps |
+| **Riba** | Interest, APR, lending, credit, financing, buy now pay later, late-payment fees on a debt | Debt traps |
 | **Maysir** | Gambling, betting, prize wheels, loot boxes, paid chance | Addiction, engineered to return less than it takes |
-| **Gharar** | What the buyer cannot see clearly: hidden fees, buried auto-renewal, dark patterns | People agree to what they were prevented from understanding |
-| **Ghish** | Fake reviews, fake scarcity, misleading claims or imagery. Also real content misused: a review or rating hidden, or shown for a subject it does not rate | Fraud, including by omission |
+| **Gharar** | What the buyer cannot see clearly: hidden fees, buried auto-renewal, dark patterns. Also commercial insurance, and protection plans or extended warranties sold as their own product (shipping protection, product protection) | People pay for what they could not understand, or for a payout that may never come |
+| **Ghish** | Fake reviews, fake scarcity, fake "was" or compare-at prices, fake bids that push a price up (najsh), misleading claims or imagery. Also real content misused: a review or rating hidden, or shown for a subject it does not rate | Fraud, including by omission |
 | **Khamr** | Alcohol, tobacco, intoxicants: storefronts, ads, delivery, age-gate bypasses | Documented at length |
 | **Fawahish** | Adult and immodest content, and infrastructure built for it | Exploitation, addiction by design |
 | **Zulm** | Tracking without consent, exploitation, engagement loops hard to leave | Open-ended on purpose. The catch-all |
-| **Kahana** | Fortune-telling, astrology and horoscopes, tarot, and charms or objects made or sold for luck, protection or healing | Money and decisions spent on a promise nobody can keep |
+| **Kahana** | Fortune-telling, astrology and horoscopes, tarot, magic (sihr), and charms or objects made or sold for luck, protection or healing | Money and decisions spent on a promise nobody can keep |
+| **Forbidden food** | Selling or promoting pork and anything made from it, carrion, or blood, and meat sold as halal that is not | None claimed. Meat falsely sold as halal is also ghish |
 | **Gold and silk for men** | Making, configuring or selling gold or silk for men to wear | None claimed |
 | **Devotional objects** | Producing or configuring objects used in worship | None claimed |
 | **Awrah in images** | Producing, editing, uploading or QAing images that show a woman or girl, or a man uncovered between navel and knee: model shots, sample or test photos, fixtures, screenshots of a page that shows one | None claimed |
 | **Festivals of other faiths** | Producing content that celebrates or promotes another faith's festival or one grown from it (Christmas, Easter, Valentine's Day, Halloween, Diwali): campaign copy, banners, labels, demo data and screenshots, and goods made for the day such as cards, trees and ornaments | None claimed |
 
-The last four rows rest on no harm argument and should not pretend to. If any is not
-part of the user's line, drop it.
+Rows marked "None claimed" rest on the ruling alone, and that is enough. Do not invent a
+harm to justify them.
 
 With awrah in images the picture is the category, not the code around it, and not every
 person. A woman or girl is the row: a model wearing the necklace, a girl in a test
@@ -91,6 +92,39 @@ With gold and silk the wearer is the category, not the material. A gold chain so
 women is jewelry; the same chain listed for men is the row. Plated, filled and low-karat
 gold are where scholars differ, so name it and let the user draw the line. A shared
 feature that only sorts or lists a shop's men's gold among everything else is incidental.
+
+With insurance the separate sale is the category. The International Islamic Fiqh Academy
+treats commercial insurance as forbidden for its gharar, and many scholars treat a
+protection plan or extended warranty sold on its own the same way: you pay now for a
+payout that may never come. A paid checkout add-on like shipping protection is the row; a
+shop that reships a lost parcel at its own cost is not. A warranty already built into the
+product's price is where scholars differ (see below). Cooperative insurance (takaful) is
+the alternative scholars point to.
+
+With food the product is the category. A shop that sells pork, or ships it, is the row. A
+filter that keeps pork out of a shop, or a label saying a product has none, is not.
+Ingredients that processing may change, like gelatin, are where scholars differ (see
+below).
+
+With prices the claim is the category. A crossed-out "was" price the item never sold at,
+or a compare-at price set only to make the sale look bigger, is ghish. A real past price,
+shown honestly, is fine.
+
+## Where scholars differ
+
+Some questions have respected scholars on both sides. Do not settle them yourself, and do
+not flag them every time. Ask the user once, keep the answer, and follow it after that:
+
+- Plated, filled or low-karat gold for men.
+- Sales days that sit on a festival's calendar, like Black Friday.
+- A covered woman's face and hands in an image.
+- Photos and video of people and animals at all. Drawn images of living beings are a
+  stricter question than photos.
+- Music and musical instruments.
+- A warranty that is part of the product's price, not sold on its own.
+- Ingredients changed by processing, like gelatin.
+
+On these, the view the user follows is the line. Everywhere else, the table is.
 
 ## "I only built the form"
 
@@ -207,15 +241,16 @@ a similar one pasted beside it.
 
 **Given a branch, diff or PR.** Read what the code does, not what files are called. Use
 `git diff <base>...HEAD`. Look for interest arithmetic, randomised payouts, countdown
-timers and stock counts that are not real, fees absent from the UI, auto-renew defaults,
-tracking calls, reviews or ratings that get filtered, replaced or hidden, and added or
-changed images that show a woman, a girl or an uncovered man. Read the
-tests too: a green suite can pin the wrong behaviour in place, and its assertions tell you
-what the author decided was correct. Count the blast radius before you characterise the
-intent, and report the number even when it weakens your case, because a rule that hides
-mostly good reviews is still misattribution but it is not a scheme. Report per file. Then
-say what you **could not** see: configuration, seeded data, feature flags. A review hiding
-its blind spots is worse than none.
+timers and stock counts that are not real, "was" prices the item never sold at, fees
+absent from the UI, insurance or protection add-ons, auto-renew defaults, tracking calls,
+reviews or ratings that get filtered, replaced or hidden, and added or changed images
+that show a woman, a girl or an uncovered man. Read the tests too: a green suite can pin
+the wrong behaviour in place, and its assertions tell you what the author decided was
+correct. Count the blast radius before you characterise the intent, and report the number
+even when it weakens your case, because a rule that hides mostly good reviews is still
+misattribution but it is not a scheme. Report per file. Then say what you **could not**
+see: configuration, seeded data, feature flags. A review hiding its blind spots is worse
+than none.
 
 **Given a client or contract.** Map it: the core business, how much of the work touches a
 category, whether that part can be carved out, what to negotiate up front. Then stop.
@@ -239,18 +274,33 @@ map to ask a good question.
 
 ## Sources
 
-Verified against the source. Qur'an is Dr. Mustafa Khattab, The Clear Quran, via
-quran.com. Cooperation: 5:2. Riba: 2:275, and Sahih Muslim from Jabir for the recorder.
-Khamr, maysir, and drawing lots for decisions (kahana): 5:90. Amulets (kahana): Abu Dawud
-from Ibn Mas'ud. Gharar and ghish: Sahih Muslim. Zulm: hadith qudsi in Sahih Muslim from
-Abu Dharr. Fawahish: 17:32. Gold and silk for men: Abu Musa al-Ash'ari, in Tirmidhi and
-Nasa'i. Lowering the gaze and not revealing adornment (awrah in images): 24:30-31, and
-Sahih Muslim from Abu Sa'id al-Khudri on not looking at another's awrah. Festivals of
-other faiths: Anas, in Abu Dawud and Nasa'i, on the two days of play in Medina replaced by
-the two Eids, and Ibn Umar, in Abu Dawud, "whoever imitates a people is one of them".
-Doubtful
-matters: Nawawi's sixth, from an-Nu'man ibn Bashir, in Bukhari and Muslim, whose working
-form is: **if it keeps nagging, that is information.**
+Checked against the source. Qur'an translation is Dr. Mustafa Khattab, The Clear Quran, on
+quran.com. Hadith are checked on sunnah.com.
+
+- Cooperation in good, not in sin: Qur'an 5:2.
+- Riba: 2:275, and Sahih Muslim from Jabir for the one who records it. Late fees on a debt
+  count as riba: the Islamic Fiqh Council, as quoted on islamqa.info (answer 1231).
+- Maysir and khamr, and drawing lots to decide (kahana): 5:90.
+- Khamr's supply chain: Anas, in Tirmidhi and Ibn Majah. The one who carries it, sells it
+  or lives on its price is cursed along with the drinker.
+- Selling wine, carrion, pigs and idols: Jabir, in Bukhari and Muslim.
+- Forbidden food: 2:173 and 5:3.
+- Gharar and ghish: Sahih Muslim. Najsh (fake bids): Ibn Umar, in Bukhari.
+- Commercial insurance: International Islamic Fiqh Academy, resolution 9 (9/2), Jeddah,
+  1985 (iifa-aifi.org). Extended warranty sold on its own: islamqa.info (answer 176025).
+- Zulm: hadith qudsi in Sahih Muslim from Abu Dharr. Spying, behind tracking: 49:12.
+- Fawahish: 17:32.
+- Kahana: amulets, Abu Dawud from Ibn Mas'ud. Magic: 2:102.
+- Gold and silk for men: Abu Musa al-Ash'ari, in Tirmidhi and Nasa'i.
+- Awrah in images: lowering the gaze and not showing adornment, 24:30-31, and Sahih Muslim
+  from Abu Sa'id al-Khudri on not looking at another's awrah.
+- Festivals of other faiths: Anas, in Abu Dawud and Nasa'i, on the two days of play in
+  Medina replaced by the two Eids. Ibn Umar, in Abu Dawud: "whoever imitates a people is
+  one of them".
+- Photos of living beings, where scholars differ: SeekersGuidance and IslamWeb both set
+  out the two views.
+- Doubtful matters: Nawawi's sixth, from an-Nu'man ibn Bashir, in Bukhari and Muslim. Its
+  working form: **if it keeps nagging, that is information.**
 
 These establish that the categories exist. They do not settle a case, and quoting them at
 someone is not the same as answering the question.

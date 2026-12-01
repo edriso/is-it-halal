@@ -3,7 +3,9 @@
 Your AI coding agent asks whether a task is something you should build, before it builds
 it.
 
-It can miss things. It helps you notice a question, it doesn't guarantee one gets asked.
+It's not perfect, and it doesn't replace doing your own research or consulting qualified
+scholars. It's simply a tool to help us be more mindful of what we build and hopefully
+catch potential issues early.
 
 "Halal" is Arabic for permitted and "haram" for forbidden. In Islam, haram covers things a
 Muslim should not take part in, including helping someone else do them. This tool is for
@@ -96,8 +98,9 @@ drafts no handover.
 It will not issue rulings. It can name a category and describe a harm. It will not tell
 you something is definitively halal or haram, cite a hadith number, or claim consensus.
 
-**It is not a fatwa.** It is a checklist written by an engineer, not a scholar. Use it to
-notice you have a question. Ask someone qualified to answer it.
+**It is not a fatwa.** It is a checklist written by an engineer, not a scholar, and it can
+miss things. Use it to notice you have a question. Then look into it yourself, and ask a
+qualified scholar you trust before you act on it.
 
 **There is no blocking hook**, on purpose. A hook cannot judge how close you are to the
 harm, and that closeness is the whole question. It would fire on ordinary work and become

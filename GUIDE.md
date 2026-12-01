@@ -305,6 +305,8 @@ quran.com. Hadith are checked on sunnah.com.
 These establish that the categories exist. They do not settle a case, and quoting them at
 someone is not the same as answering the question.
 
-**This is not a fatwa.** It is a checklist written by an engineer. Real rulings turn on
-specifics no table holds and scholars genuinely disagree on some of these. Its job is to
-make sure the question gets asked while asking is still cheap.
+**This is not a fatwa.** It is a checklist written by an engineer, and it can miss things.
+Real rulings turn on specifics no table holds and scholars genuinely disagree on some of
+these. Its job is to make sure the question gets asked while asking is still cheap. The
+user should still do their own research and ask a qualified scholar, and when you are
+unsure, say so and point them there.

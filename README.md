@@ -128,4 +128,4 @@ something here misstates a ruling, open an issue and say so plainly.
 
 ## License
 
-MIT.
+0BSD. Use it, copy it, change it and share it freely, no attribution needed.
